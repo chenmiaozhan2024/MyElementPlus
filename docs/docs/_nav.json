@@ -8,9 +8,5 @@
     "text": "组件",
     "link": "/components/component/MyButton",
     "activeMatch": "/components/"
-  },
-  {
-    "text": "Document",
-    "link": "https://rspress.rs/"
   }
 ]
