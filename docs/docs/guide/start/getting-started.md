@@ -1,51 +1,59 @@
-# Getting started
+# 快速开始
 
-## Project structure
+本节将介绍如何在项目中使用 My Element。
 
-After creating a project with `create-rspress`, you will get the following project structure:
+## 环境支持
 
-- `docs/` — The documentation source directory, configured via `root` in `rspress.config.ts`.
-- `docs/_nav.json` — The navigation bar configuration.
-- `docs/guide/_meta.json` — The sidebar configuration for the guide section.
-- `docs/public/` — Static assets directory.
-- `theme/` — Optional custom theme directory, generated when you choose the custom theme scaffold.
-- `rspress.config.ts` — The Rspress configuration file.
+My Element 是一个基于 React 的组件库，请确保你的项目满足以下条件：
 
-## Development
+- React ^18.0.0 或 ^19.0.0
+- 现代浏览器（Chrome、Edge、Firefox、Safari 等）
 
-Start the local development server:
+## 使用包管理器安装
+
+我们建议使用包管理器来安装 My Element：
 
 ```bash
-npm run dev
+npm install @my-element/components
+# 或
+pnpm add @my-element/components
+# 或
+yarn add @my-element/components
 ```
 
-:::tip
+## 完整引入
 
-You can specify the port number or host with `--port` or `--host`, such as `rspress dev --port 8080 --host 0.0.0.0`.
+如果你对打包后的体积大小不太敏感，可以直接完整引入：
 
-:::
+```tsx
+import { MyButton, MyInput, MySelect } from '@my-element/components'
 
-## Production build
+function App() {
+  return (
+    <>
+      <MyButton type="primary">主要按钮</MyButton>
+      <MyInput placeholder="请输入内容" />
+    </>
+  )
+}
 
-Build the site for production:
-
-```bash
-npm run build
+export default App
 ```
 
-By default, Rspress will output to `doc_build` directory.
+## 按需引入
 
-## Preview
+你也可以按需引入单个组件，以减小打包体积：
 
-Preview the production build locally:
+```tsx
+import MyButton from '@my-element/components/component/MyButton/MyButton'
 
-```bash
-npm run preview
+function App() {
+  return <MyButton type="primary">主要按钮</MyButton>
+}
+
+export default App
 ```
 
-## Next steps
+## 开始使用
 
-- Learn how to use [MDX & React Components](/guide/use-mdx/components) in your docs.
-- Learn about [Code Blocks](/guide/use-mdx/code-blocks/) syntax highlighting and line highlighting.
-- Learn about [Custom Containers](/guide/use-mdx/container) for tips, warnings, and more.
-- Explore the full [Rspress documentation](https://rspress.rs/) for advanced features.
+至此，你已经完成了安装与引入。现在可以前往 [组件](/components/component/MyButton) 页面，查看所有组件的用法与示例。

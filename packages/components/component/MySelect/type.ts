@@ -28,4 +28,5 @@ export interface SelectStates {
   selectedOption: null | SelectOption
   mouseHover: boolean //是否是hover状态
   loading: boolean //是否是加载状态
+  highightIndex?: number
 }
